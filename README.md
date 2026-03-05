@@ -1,5 +1,5 @@
 # 💫 About Me:
-👩‍💼 ✦ Multimedia Engineering <br>🎮 ✦ Video Game Developer <br>💻 ✦ Data Science and Analytics Specialist (In progress) 📊<br>✏️ ✦ Junior Designer<br><br>🔅 ✦ Open to collaborations ✦ 🔅
+👩‍💼 ✦ Multimedia Engineering <br> 💻 ✦ Data Science and Analytics Specialist (In progress) 📊<br> 🎮 ✦ Video Game Developer <br> ✏️ ✦ Junior Designer<br><br>🔅 ✦ Open to collaborations ✦ 🔅
 
 
 ## 🌐 Socials:
